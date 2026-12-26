@@ -1,9 +1,3 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -12,7 +6,23 @@ using System.Threading.Tasks;
 
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using System.Text;
+using System.Threading.Tasks;
+
+using System;
+using System.Collections.Generic;
+using System.Text;
+
+public class Case
+{
+       public int Price;      
+    public Case(int price)
+    {
+        Price = price;
+    }
+}
+
 
 
 public class Methods
@@ -165,6 +175,8 @@ public class Methods
                                                                                                  │ └─╚═══════════════════════════════════════════════════════════════════╝─┘ │                                                                                                 
                                                                                                  │  (+)                    ===     P I X E L     ===                    (+)  │                                                                                                 
                                                                                                  └───────────────────────────────────────────────────────────────────────────┘                                                                                                 ");
+        
+
 
     }
 
@@ -237,6 +249,32 @@ public class Methods
                                                                                                  │  (+)                    ===     P I X E L     ===                    (+)  │                                                                                                 
                                                                                                  └───────────────────────────────────────────────────────────────────────────┘                                                                                                 ");
 
+
+        Case g1 = new Case(30);
+
+        char s1 = Console.ReadKey(true).KeyChar;
+
+        switch (s1)
+        {
+            case '1':
+                if (c1.Price <= user.coins)
+                {
+                    user.coins -= c1.Price; // Списываем 30 монет
+                    Console.Write("\x1b[2J\x1b[3J\x1b[H");
+                    Methods.priseex();      // Экран, что кейс куплен
+                    Console.ReadKey(true);  // Ждём нажатия, чтобы экран не закрылся сразу
+                }
+                else
+                {
+                    Console.Write("\x1b[2J\x1b[3J\x1b[H");
+                    Methods.NOprise();      // Экран, что нету денег
+                    Console.ReadKey(true);  // Ждём нажатия, чтобы экран не закрылся сразу
+                }
+                break;
+
+            case '0':
+                return;
+        }
     }
 
 
@@ -308,7 +346,31 @@ public class Methods
                                                                                                  │ └─╚═══════════════════════════════════════════════════════════════════╝─┘ │                                                                                                 
                                                                                                  │  (+)                    ===     P I X E L     ===                    (+)  │                                                                                                 
                                                                                                  └───────────────────────────────────────────────────────────────────────────┘                                                                                                 ");
+        Case 1p = new Case(30);
 
+        char s2 = Console.ReadKey(true).KeyChar;
+
+        switch (s2)
+        {
+            case '1':
+                if (c1.Price <= user.coins)
+                {
+                    user.coins -= c1.Price; // Списываем 30 монет
+                    Console.Write("\x1b[2J\x1b[3J\x1b[H");
+                    Methods.priseex();      // Экран, что кейс куплен
+                    Console.ReadKey(true);  // Ждём нажатия, чтобы экран не закрылся сразу
+                }
+                else
+                {
+                    Console.Write("\x1b[2J\x1b[3J\x1b[H");
+                    Methods.NOprise();      // Экран, что нету денег
+                    Console.ReadKey(true);  // Ждём нажатия, чтобы экран не закрылся сразу
+                }
+                break;
+
+            case '0':
+                return;
+        }
     }
 
     public static void case2S()
@@ -379,7 +441,31 @@ public class Methods
                                                                                                  │ └─╚═══════════════════════════════════════════════════════════════════╝─┘ │                                                                                                 
                                                                                                  │  (+)                    ===     P I X E L     ===                    (+)  │                                                                                                 
                                                                                                  └───────────────────────────────────────────────────────────────────────────┘                                                                                                 ");
+        Case g1 = new Case(65);
 
+        char s3 = Console.ReadKey(true).KeyChar;
+
+        switch (s3)
+        {
+            case '1':
+                if (c1.Price <= user.coins)
+                {
+                    user.coins -= c1.Price; // Списываем 30 монет
+                    Console.Write("\x1b[2J\x1b[3J\x1b[H");
+                    Methods.priseex();      // Экран, что кейс куплен
+                    Console.ReadKey(true);  // Ждём нажатия, чтобы экран не закрылся сразу
+                }
+                else
+                {
+                    Console.Write("\x1b[2J\x1b[3J\x1b[H");
+                    Methods.NOprise();      // Экран, что нету денег
+                    Console.ReadKey(true);  // Ждём нажатия, чтобы экран не закрылся сразу
+                }
+                break;
+
+            case '0':
+                return;
+        }
     }
 
     public static void caseP2()
@@ -450,7 +536,31 @@ public class Methods
                                                                                                  │ └─╚═══════════════════════════════════════════════════════════════════╝─┘ │                                                                                                 
                                                                                                  │  (+)                    ===     P I X E L     ===                    (+)  │                                                                                                 
                                                                                                  └───────────────────────────────────────────────────────────────────────────┘                                                                                                 ");
+        Case g2 = new Case(65);
 
+        char s4 = Console.ReadKey(true).KeyChar;
+
+        switch (s4)
+        {
+            case '1':
+                if (c1.Price <= user.coins)
+                {
+                    user.coins -= c1.Price; // Списываем 65 монет
+                    Console.Write("\x1b[2J\x1b[3J\x1b[H");
+                    Methods.priseex();      // Экран, что кейс куплен
+                    Console.ReadKey(true);  // Ждём нажатия, чтобы экран не закрылся сразу
+                }
+                else
+                {
+                    Console.Write("\x1b[2J\x1b[3J\x1b[H");
+                    Methods.NOprise();      // Экран, что нету денег
+                    Console.ReadKey(true);  // Ждём нажатия, чтобы экран не закрылся сразу
+                }
+                break;
+
+            case '0':
+                return;
+        }
     }
 
     public static void case3S()
@@ -521,7 +631,31 @@ public class Methods
                                                                                                  │ └─╚═══════════════════════════════════════════════════════════════════╝─┘ │                                                                                                 
                                                                                                  │  (+)                    ===     P I X E L     ===                    (+)  │                                                                                                 
                                                                                                  └───────────────────────────────────────────────────────────────────────────┘                                                                                                 ");
+        Case g1 = new Case(120);
 
+        char s5 = Console.ReadKey(true).KeyChar;
+
+        switch (s5)
+        {
+            case '1':
+                if (c1.Price <= user.coins)
+                {
+                    user.coins -= c1.Price; // Списываем 30 монет
+                    Console.Write("\x1b[2J\x1b[3J\x1b[H");
+                    Methods.priseex();      // Экран, что кейс куплен
+                    Console.ReadKey(true);  // Ждём нажатия, чтобы экран не закрылся сразу
+                }
+                else
+                {
+                    Console.Write("\x1b[2J\x1b[3J\x1b[H");
+                    Methods.NOprise();      // Экран, что нету денег
+                    Console.ReadKey(true);  // Ждём нажатия, чтобы экран не закрылся сразу
+                }
+                break;
+
+            case '0':
+                return;
+        }
     }
 
     public static void caseP3()
@@ -593,7 +727,31 @@ public class Methods
                                                                                                  │  (+)                    ===     P I X E L     ===                    (+)  │                                                                                                 
                                                                                                  └───────────────────────────────────────────────────────────────────────────┘                                                                                                 ");
 
+        Case g1 = new Case(120);
 
+        char s6 = Console.ReadKey(true).KeyChar;
+
+        switch (s6)
+        {
+            case '1':
+                if (c1.Price <= user.coins)
+                {
+                    user.coins -= c1.Price; // Списываем 30 монет
+                    Console.Write("\x1b[2J\x1b[3J\x1b[H");
+                    Methods.priseex();      // Экран, что кейс куплен
+                    Console.ReadKey(true);  // Ждём нажатия, чтобы экран не закрылся сразу
+                }
+                else
+                {
+                    Console.Write("\x1b[2J\x1b[3J\x1b[H");
+                    Methods.NOprise();      // Экран, что нету денег
+                    Console.ReadKey(true);  // Ждём нажатия, чтобы экран не закрылся сразу
+                }
+                break;
+
+            case '0':
+                return;
+        }
     }
 
 
@@ -749,37 +907,39 @@ public class Methods
                 case '1':
                     Console.Write("\x1b[2J\x1b[3J\x1b[H");
                     Methods.case1S();
+                    Console.ReadKey(true);
                     break;
                 case '2':
                     Console.Write("\x1b[2J\x1b[3J\x1b[H");
                     Methods.caseP1();
+                    Console.ReadKey(true);
                     break;
                 case '3':
                     Console.Write("\x1b[2J\x1b[3J\x1b[H");
                     Methods.case2S();
+                    Console.ReadKey(true);
                     break;
                 case '4':
                     Console.Write("\x1b[2J\x1b[3J\x1b[H");
                     Methods.caseP2();
+                    Console.ReadKey(true);
                     break;
                 case '5':
                     Console.Write("\x1b[2J\x1b[3J\x1b[H");
                     Methods.case3S();
+                    Console.ReadKey(true);
                     break;
                 case '6':
                     Console.Write("\x1b[2J\x1b[3J\x1b[H");
                     Methods.caseP3();
+                    Console.ReadKey(true);
                     break;
-                case '7':
-                    Console.Write("\x1b[2J\x1b[3J\x1b[H");
-                    Methods.case1();
-                    break;
+                case '0':      
+                    return;
+
             }
         }
     }
 }
-
-
-
-
-
+// PLANERPUY PLANERPUY PLANERPUY PLANERPUY PLANERPUY PLANERPUY PLANERPUY PLANERPUY PLANERPUY PLANERPUY 
+// надо доделать меню
