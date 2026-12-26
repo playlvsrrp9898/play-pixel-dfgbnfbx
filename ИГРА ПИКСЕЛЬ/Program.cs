@@ -1,10 +1,9 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
 using System;
 using System.Collections.Generic;
 using System.Text;
+
+
+
 
 bool running = true;
 while (running)
@@ -50,7 +49,10 @@ while (running)
 
     }
 }
-
+public static class user
+{
+    public static int coins = 0;
+}
 
 
 
